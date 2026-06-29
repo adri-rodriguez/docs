@@ -1,3 +1,10 @@
+---
+title: "02 · Gameplay and Quests"
+parent: Dungeon Driven Development
+nav_order: 2
+permalink: /ddd/02-gameplay-and-quests/
+---
+
 ## 02. Gameplay and Quests
 
 ## What Is Being Gamified

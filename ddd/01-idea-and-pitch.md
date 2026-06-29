@@ -1,3 +1,10 @@
+---
+title: "01 · Idea and Pitch"
+parent: Dungeon Driven Development
+nav_order: 1
+permalink: /ddd/01-idea-and-pitch/
+---
+
 ## 01. Idea and Pitch
 
 ## One-Liner

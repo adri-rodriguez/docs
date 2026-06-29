@@ -1,0 +1,63 @@
+# Site settings
+title: "Adrián Rodríguez — Docs"
+description: >-
+  Living documentation for Dungeon Driven Development (DDD) and OrchAId:
+  governance, gameplay, agents, architecture, and telemetry.
+lang: en
+
+# Production URL for the GitHub Pages project site.
+# `baseurl` is injected by the GitHub Actions workflow at build time
+# (`--baseurl "${{ steps.pages.outputs.base_path }}"`), so it is left empty
+# here to keep local builds working at the site root.
+url: "https://adri-rodriguez.github.io"
+baseurl: ""
+
+# Theme (pinned in the Gemfile for reproducible GitHub Actions builds)
+theme: just-the-docs
+
+# Apply the theme layout to every page that has front matter
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+# ---- Just the Docs options ----
+search_enabled: true
+search:
+  heading_level: 3
+  previews: 3
+  preview_words_before: 5
+  preview_words_after: 10
+
+# Render the Mermaid diagrams used across the docs
+mermaid:
+  version: "11.4.1"
+
+# Navigation / reading aids
+heading_anchors: true
+back_to_top: true
+back_to_top_text: "Back to top"
+
+# External links shown in the top-right of every page
+aux_links:
+  "GitHub repository":
+    - "https://github.com/adri-rodriguez/docs"
+aux_links_new_tab: true
+
+# Footer
+last_edit_timestamp: false
+
+# Plugins (also loaded via the Gemfile :jekyll_plugins group)
+plugins:
+  - jekyll-seo-tag
+  - jekyll-include-cache
+
+# Keep build tooling out of the generated site
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - .github/
+  - .gitignore
+  - README-pages.md

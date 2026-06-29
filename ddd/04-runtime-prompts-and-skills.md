@@ -1,3 +1,10 @@
+---
+title: "04 · Runtime, Prompts, and Skills"
+parent: Dungeon Driven Development
+nav_order: 4
+permalink: /ddd/04-runtime-prompts-and-skills/
+---
+
 ## 04. Runtime, Prompts, and Skills
 
 ## Runtime Principle

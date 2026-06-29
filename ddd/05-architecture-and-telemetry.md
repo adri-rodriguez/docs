@@ -1,3 +1,10 @@
+---
+title: "05 · Architecture and Telemetry"
+parent: Dungeon Driven Development
+nav_order: 5
+permalink: /ddd/05-architecture-and-telemetry/
+---
+
 ## 05. Architecture and Telemetry
 
 ## MVP Architecture

@@ -1,0 +1,42 @@
+// Custom styles for the OrchAId / DDD documentation site.
+// This file is imported automatically by the Just the Docs theme.
+
+// ---- Landing page ----
+.home-hero {
+  margin-bottom: 2rem;
+}
+
+.home-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1.25rem;
+  margin: 2rem 0;
+}
+
+.home-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  border: 1px solid $border-color;
+  border-radius: 0.5rem;
+  background-color: $body-background-color;
+  transition: box-shadow 200ms ease, transform 200ms ease;
+
+  h3 {
+    margin-top: 0;
+  }
+
+  p {
+    flex-grow: 1;
+  }
+
+  .btn {
+    align-self: flex-start;
+    margin-top: 0.5rem;
+  }
+}
+
+.home-card:hover {
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}

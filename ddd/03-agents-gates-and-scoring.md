@@ -1,3 +1,10 @@
+---
+title: "03 · Agents, Gates, and Scoring"
+parent: Dungeon Driven Development
+nav_order: 3
+permalink: /ddd/03-agents-gates-and-scoring/
+---
+
 ## 03. Agents, Gates, and Scoring
 
 ## Role Separation
